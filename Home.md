@@ -58,3 +58,7 @@ During testing, we found that relying on odometry for movement was also not enti
 
 This competition proved that time and testing are a necessity when using navigation and vision within a project, as both can prove to be unreliable during execution. With this we found that having backups for each piece of a robotics project should be included, whether that be an emergency method for handling movement in a space, given that the localization can not occur, or if something crashes during execution as well as having varied methods for detection, as it is not at a point that can be deemed completely reliable without false flags. 
 Our approach for this competition was seen in parts through other competitors, so that leads us to believe that the approach we used for this competition would be something to further explore, but the execution needs to be improved upon. Time needs to be focused on the most pressing areas first before continuing to the less essential components of a project.
+
+
+https://www.youtube.com/watch?v=MjVHIKPOf8E&feature=youtu.be
+MATT VIDEO HERE
