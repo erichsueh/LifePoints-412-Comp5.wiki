@@ -28,8 +28,6 @@ As shown by the picture below.
 ![Turtlebot family picture](http://www.turtlebot.com/assets/images/turtlebot_family.png)
 We're also given a Asus Xtion Pro sensor which can both record RGB images and a depth image. It also has about a view of 58 degrees horizontal and a 45 degree vertical view.
 
-We also have a side mounted webcam in order to detect Easter eggs on the side. We also had to change the structure of our robot as the robot is too close to the ground and it's harder to detect when the field of view is too short. Therefore we included another base for both the asus xiton pro and the home usb webcam.
-
 ### Hypothesis
 
 
