@@ -54,3 +54,4 @@ This experiment demonstrated some of the key features in regards to message deli
 
 ### Conclusion
 
+This competition was completed successfully, by approaching it in a modular manner, allowing for plenty of time for potential problems and developing each component in a simple fashion to allow for simple bug testing. The robot was capable of completing all the mandatory tests, with the only incomplete test being docking, which should be simple to add given that the problems of our approach were corrected. A single robot working on this system allowed for each task to be completed sequentially, although it was incapable of handling if the message was lost during transmission and other assumptions that were made about the network connections. For future considerations, we would like to test the scalability of this system and add other robots and requesters to complete testing in a realistic environment.
