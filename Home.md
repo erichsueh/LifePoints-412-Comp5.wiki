@@ -29,19 +29,17 @@ As shown by the picture below.
 We're also given a Asus Xtion Pro sensor which can both record RGB images and a depth image. It also has about a view of 58 degrees horizontal and a 45 degree vertical view.
 
 ### Hypothesis
-
+We assume that the robot can carry a decent amount of things and be fairly easy to use based off of our UI design. 
 
 ### Approach:
 
 
 ### Final Results:
- 
+As you can see with the video below, it works wonders.
+https://www.youtube.com/watch?v=MjVHIKPOf8E&feature=youtu.be
 
 ### Analysis:
 
 
 ### Conclusion
 
-
-https://www.youtube.com/watch?v=MjVHIKPOf8E&feature=youtu.be
-MATT VIDEO HERE
